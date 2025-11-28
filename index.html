@@ -14,11 +14,13 @@
 
     <main class="container">
         <h1>Register my data</h1>
-        <form action="">
+        <form action="./server/save.php" method="POST">
             <fieldset>
                 <legend>Personal data</legend>
                 <!----Nombre completo-->
                 <label for="full-name">* Full name</label>
+
+                <!--Cliente-->
                 <input type="text" id="full-name" name="full-name" placeholder="Pepito Perez" required minlength="3"
                     maxlength="80">
 
